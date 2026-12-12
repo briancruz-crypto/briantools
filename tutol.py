@@ -877,9 +877,9 @@ def approvalf():
 
 ll=str([hari,tanggal])
 kk=str([xy,co])
-hx=(f"""  [bold green1]DEVELOPER[medium_purple1]   ⟩ [bold green1]Brian Cruz
-  [bold green1]FACEBOOK[medium_purple1]    ⟩ [bold green1]https://facebook.com/brian.cruz
-  [bold green1]TOOL/KEY_11[medium_purple1] ⟩ [bold green1]key — brian321deft63529_01O10
+hx=(f"""  [bold green1]DEVELOPER[medium_purple1]   ⟩ [bold green1]jxmesIT
+  [bold green1]TELEGRAM[medium_purple1]    ⟩ [bold green1]t.me/jxmesIT
+  [bold green1]TOOL/KEY_11[medium_purple1] ⟩ [bold green1]key — jxmesIT-321deft63529_01O10
   [bold green1]TODAY DATE[medium_purple1]  ⟩ [bold green1]{ll}
   [bold green1]IP COUNTRY[medium_purple1]  ⟩ [bold green1]{kk}""")
 def banner():
