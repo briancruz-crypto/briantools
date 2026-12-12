@@ -8,3 +8,4 @@ git clone https://github.com/briancruz-crypto/briantools
 cd briancruz 
 git pull 
 python pageregister.py
+python tutol.py
